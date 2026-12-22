@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071426" />
+  <meta name="description" content="INVESTMENT ONE — Institutional Uzbekistan Investment Advisory, True Geographic 14-Region Intelligence, 67 Country Passports, 1,036 Verified Companies & Protected Private CRM." />
+  <title>INVESTMENT ONE — Uzbekistan Sovereign Investment Intelligence</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="compliance-ribbon" role="region" aria-label="Compliance & Verification Banner">
+    <div class="container">
+      <div>
+        <span class="ribbon-pill" data-i18n="ribbon_pill">PRIVATE ADVISORY SANDBOX • NO OFFICIAL GOVERNMENT MANDATE</span>
+        <span data-i18n="ribbon_text">Public layers expose 0 private emails • Readiness Score (max 90/100) is analytical fit only, NOT investment consent • 0 automated emails sent.</span>
+      </div>
+      <div class="ribbon-meta tabular">
+        <span id="verifiedDateStamp">Verified: 2026-12-22</span>
+        <span id="pwaStatusBadge">PWA: Ready</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CLEAN 3-ZONE INSTITUTIONAL TOPBAR -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#public-home" class="brand" id="brandHomeLink">
+        <div class="brand-crest" aria-hidden="true">IO</div>
+        <div>
+          <div class="brand-name">INVESTMENT ONE</div>
+          <div class="brand-tag" data-i18n="brand_tag">Uzbekistan Investment Intelligence</div>
+        </div>
+      </a>
+
+      <nav class="zone-switcher" aria-label="Primary Platform Zones">
+        <button type="button" class="zone-btn active" data-zone="public">
+          <span class="zone-dot" aria-hidden="true"></span>
+          <span data-i18n="zone_public">Public Website</span>
+        </button>
+        <button type="button" class="zone-btn" data-zone="intelligence">
+          <span class="zone-dot" aria-hidden="true"></span>
+          <span data-i18n="zone_intel">Investment Intelligence</span>
+        </button>
+        <button type="button" class="zone-btn" data-zone="crm">
+          <span class="zone-dot" aria-hidden="true"></span>
+          <span data-i18n="zone_crm">Private CRM</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="seg-group" role="group" aria-label="Language switcher">
+          <button type="button" class="seg-btn active" data-lang="uz" aria-label="O'zbekcha">UZ</button>
+          <button type="button" class="seg-btn" data-lang="ru" aria-label="Русский">RU</button>
+          <button type="button" class="seg-btn" data-lang="en" aria-label="English">EN</button>
+        </div>
+        <button type="button" class="btn btn-sm" id="themeToggle" aria-label="Toggle Light and Dark Theme">Dark</button>
+        <button type="button" class="btn btn-sm btn-gold" id="installPwaBtn" style="display:none" aria-label="Install PWA">Install</button>
+        <button type="button" class="btn btn-sm mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Section Menu">Sections</button>
+      </div>
+    </div>
+
+    <!-- Contextual Sub-Nav for Active Zone (max 5 clean items!) -->
+    <div class="subnav-bar" id="subnavBar">
+      <div class="container subnav-inner">
+        <div class="subnav-links" id="subnavLinks" role="navigation" aria-label="Zone Navigation"></div>
+        <div class="zone-context-pill" id="zoneContextPill"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- EXECUTIVE HERO (Visible on Public Website Landing) -->
+  <section class="hero" id="heroBanner">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow" data-i18n="hero_eyebrow">UZBEKISTAN SOVEREIGN FDI &amp; INDUSTRIAL ORIGINATION</div>
+        <h1 data-i18n="hero_title">Institutional Gateway to Uzbekistan’s 14 Regions &amp; 1,036 Audited Global Investors</h1>
+        <p class="hero-lead" data-i18n="hero_lead">Connecting verified international manufacturers, commercial banks, DFIs, and logistics operators with Uzbekistan’s PF-177 privatization catalog, New Tashkent PF-243 incentives, and Free Economic Zones.</p>
+        <div class="hero-cta-row">
+          <button type="button" class="btn btn-gold" data-open-view="intel-investors" data-i18n="cta_investors">Explore 1,036 Investor CRM</button>
+          <button type="button" class="btn btn-emerald" data-open-view="intel-matching" data-i18n="cta_matching">Launch AI Matching</button>
+          <button type="button" class="btn" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.28);" data-open-view="intel-countries" data-i18n="cta_countries">67 Country Passports</button>
+        </div>
+        <div class="hero-trust-strip">
+          <span><strong data-i18n="trust_1_k">100% Audited Sectors:</strong> <span data-i18n="trust_1_v">Banks, OEMs, Funds &amp; Logistics strictly separated</span></span>
+          <span><strong data-i18n="trust_2_k">Calibrated Scoring:</strong> <span data-i18n="trust_2_v">Max 90/100 analytical fit (0 false 100% consent claims)</span></span>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="hero-kpi-grid tabular" aria-label="Audited Key Indicators">
+          <div class="hero-kpi">
+            <div class="hero-kpi-num" id="kpiTotal">1,036</div>
+            <div class="hero-kpi-lbl" data-i18n="kpi_total">Audited Foreign Entities (0 Duplicates)</div>
+          </div>
+          <div class="hero-kpi">
+            <div class="hero-kpi-num" id="kpiConfirmed">257</div>
+            <div class="hero-kpi-lbl" data-i18n="kpi_confirmed">Confirmed UZ Presence / Active Dialogue</div>
+          </div>
+          <div class="hero-kpi">
+            <div class="hero-kpi-num">67 / 14</div>
+            <div class="hero-kpi-lbl" data-i18n="kpi_geo">Country Passports / Official UZ Regions</div>
+          </div>
+          <div class="hero-kpi">
+            <div class="hero-kpi-num" id="kpiMaxScore">90 / 100</div>
+            <div class="hero-kpi-lbl" data-i18n="kpi_maxscore">Max Readiness Index (Not Consent)</div>
+          </div>
+        </div>
+        <div class="hero-audit-foot" data-i18n="hero_audit_foot">
+          Source provenance &amp; verification date (2026-12-22) attached to every company, regional asset, and country passport.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- ==================== ZONE 1: PUBLIC WEBSITE ==================== -->
+    <section id="view-pub-home" class="view-panel active" aria-labelledby="mapHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="mapHeading" data-i18n="map_title">True Geographic Investment Map of Uzbekistan (14 Official Regions)</h2>
+          <p data-i18n="map_sub">Click any region on the geoBoundaries ADM1 administrative map to inspect MIIT PF-177 assets, Free Economic Zones, and audited foreign investors.</p>
+        </div>
+        <span class="provenance-stamp">Map Source: <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener noreferrer">geoBoundaries ADM1 (CC-BY 4.0)</a> • 2026-12-22</span>
+      </div>
+
+      <div class="split-map">
+        <div class="card card-elevated">
+          <div class="map-stage">
+            <svg id="uzGeoMap" class="uz-geo-svg" viewBox="0 0 960 620" role="img" aria-label="True Geographic Interactive Map of Uzbekistan 14 Administrative Regions"></svg>
+            <div class="map-legend">
+              <div class="legend-swatches">
+                <span class="swatch"><i style="background:#0c2d57;"></i> 100+ investors</span>
+                <span class="swatch"><i style="background:#1b4d85;"></i> 50–99</span>
+                <span class="swatch"><i style="background:#346ca6;"></i> 30–49</span>
+                <span class="swatch"><i style="background:#5a8cc0;"></i> &lt;30</span>
+                <span class="swatch"><i style="background:#0e5a43;"></i> Selected</span>
+              </div>
+              <div id="mapHoverStatus" class="tabular" style="font-weight:600; color:var(--navy);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-elevated" id="mapQuickPassport"></div>
+      </div>
+
+      <!-- 3-Tier Architecture Value Proposition Cards -->
+      <div class="grid-3" style="margin-top:22px;">
+        <div class="card">
+          <span class="badge badge-confirmed">1 • Public Website</span>
+          <h3 style="margin:10px 0 6px;" data-i18n="arch_1_t">For International Investors</h3>
+          <p style="margin:0 0 12px; font-size:13.5px; color:var(--ink-muted);" data-i18n="arch_1_d">Verified Uzbekistan entry regimes (PF-243, FEZ, Karakalpakstan), live e-auksion project statuses, and an interactive statutory tax calculator.</p>
+          <button type="button" class="btn btn-sm btn-primary" data-open-view="pub-projects" data-i18n="arch_1_btn">Explore Flagship Projects</button>
+        </div>
+        <div class="card">
+          <span class="badge badge-indigo">2 • Investment Intelligence</span>
+          <h3 style="margin:10px 0 6px;" data-i18n="arch_2_t">14 Regions • 67 Countries • 1,036 Entities</h3>
+          <p style="margin:0 0 12px; font-size:13.5px; color:var(--ink-muted);" data-i18n="arch_2_d">Institutional CRM directory with separated entity types (OEMs, Banks, DFIs, Logistics), calibrated readiness scoring (max 90/100), and AI Matching.</p>
+          <button type="button" class="btn btn-sm btn-emerald" data-open-view="intel-investors" data-i18n="arch_2_btn">Open Intelligence Hub</button>
+        </div>
+        <div class="card">
+          <span class="badge badge-navy">3 • Private CRM (RBAC)</span>
+          <h3 style="margin:10px 0 6px;" data-i18n="arch_3_t">Negotiations, Contacts &amp; Data Room</h3>
+          <p style="margin:0 0 12px; font-size:13.5px; color:var(--ink-muted);" data-i18n="arch_3_d">Server-protected executive contact records, Top-30 deal Kanban, Top-100 draft outreach governance (0 sent), and MIIT briefing documents.</p>
+          <button type="button" class="btn btn-sm btn-gold" data-open-view="crm-admin" data-i18n="arch_3_btn">Open Private CRM</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-pub-projects" class="view-panel" aria-labelledby="prjHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="prjHeading" data-i18n="prj_title">Uzbekistan Flagship Investment Projects &amp; Privatization Lots</h2>
+          <p data-i18n="prj_sub">MIIT PF-177 assets, New Tashkent PF-243 strategic incentives, and FEZ Greenfield industrial sites with mandatory audit status badges.</p>
+        </div>
+        <span class="provenance-stamp">Source: MIIT Letter 04-94-2154/18 &amp; e-auksion.uz • Verified: 2026-12-22</span>
+      </div>
+      <div class="notice">
+        <strong data-i18n="audit_warn_lbl">Mandatory Legal Verification Notice:</strong> <span data-i18n="audit_warn_txt">Only explicitly verified lots are labeled LIVE_AUCTION_VERIFIED. Reverted or trust-managed assets (e.g., Humo Air, PQ-391) carry mandatory AUDIT WARNING flags and require fresh Davaktiv confirmation before commercial commitments.</span>
+      </div>
+      <div class="filter-grid">
+        <select id="projRegionFilter" aria-label="Filter projects by region"><option value="">All 14 Regions</option></select>
+        <select id="projTrackFilter" aria-label="Filter projects by track">
+          <option value="">All Investment Tracks</option>
+          <option value="PF-177">PF-177 Privatization</option>
+          <option value="PF-243">PF-243 Strategic &gt;=$50M</option>
+          <option value="Greenfield">Greenfield / JV / FEZ</option>
+        </select>
+      </div>
+      <div id="projectsGrid" class="grid-2"></div>
+    </section>
+
+    <section id="view-pub-investor-cab" class="view-panel" aria-labelledby="invCabHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="invCabHeading" data-i18n="invcab_title">Foreign Investor Cabinet &amp; Tax Incentive Estimator</h2>
+          <p data-i18n="invcab_sub">Estimate illustrative FEZ, New Tashkent PF-243, or Karakalpakstan statutory incentives and manage your local saved shortlist.</p>
+        </div>
+        <span class="provenance-stamp">Basis: Tax Code of Uzbekistan &amp; PF-243 • Verified: 2026-12-22</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-top:0;">Uzbekistan FEZ &amp; PF-243 Tax Incentive Calculator</h3>
+          <div style="display:grid; gap:12px;">
+            <div>
+              <label class="field-label" for="calcCapex">Planned CAPEX (USD Millions)</label>
+              <input type="number" id="calcCapex" min="0.5" max="1000" step="0.5" value="25" />
+            </div>
+            <div>
+              <label class="field-label" for="calcZone">Target Investment Regime</label>
+              <select id="calcZone">
+                <option value="fez">Free Economic Zone (Navoiy / Angren / Jizzax / Urgut / Kokand / Pharma Park)</option>
+                <option value="pf243">New Tashkent Strategic Investment Program (PF-243, &gt;=$50M)</option>
+                <option value="karakalpak">Karakalpakstan Special 50% Tax Reduction Zone</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="calcEquipShare">Imported Machinery Share (%)</label>
+              <input type="number" id="calcEquipShare" min="10" max="90" value="55" />
+            </div>
+            <button type="button" class="btn btn-primary" id="calcTaxBtn">Calculate Illustrative Incentives</button>
+          </div>
+          <div id="calcTaxOutput" class="notice ok" style="margin-top:14px;"></div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;">Saved Shortlist &amp; Non-Binding Local Brief</h3>
+          <div id="shortlistBox" style="margin-bottom:14px;"></div>
+          <hr style="border:0; border-top:1px solid var(--border); margin:14px 0;" />
+          <label class="field-label" for="invInquiryNote">Sandbox Advisory Note (Saved Locally Only — 0 Emails Sent)</label>
+          <textarea id="invInquiryNote" rows="3" placeholder="Describe target sector, CAPEX range, and preferred region..."></textarea>
+          <div style="margin-top:10px; display:flex; gap:10px; align-items:center;">
+            <button type="button" class="btn btn-gold" id="saveInvInquiryBtn">Save Local Demo Brief</button>
+            <span id="invInquiryMsg" style="font-size:12px; color:var(--emerald); font-weight:700;"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-pub-local-cab" class="view-panel" aria-labelledby="locCabHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="locCabHeading" data-i18n="loccab_title">Local Uzbek Enterprise &amp; JV Partner Gateway</h2>
+          <p data-i18n="loccab_sub">Match local Uzbek industrial sites, brownfield plants, or commodity clusters with audited foreign OEMs for joint-venture localization.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-top:0;">Local Enterprise Co-Investment Profile</h3>
+          <div style="display:grid; gap:11px;">
+            <div>
+              <label class="field-label" for="locCompany">Uzbek Enterprise Name</label>
+              <input type="text" id="locCompany" value="Samarkand Agro-Pack Industrial LLC" />
+            </div>
+            <div>
+              <label class="field-label" for="locRegion">Region</label>
+              <select id="locRegion"></select>
+            </div>
+            <div>
+              <label class="field-label" for="locSector">Industrial Sector</label>
+              <select id="locSector"></select>
+            </div>
+            <div>
+              <label class="field-label" for="locContrib">Local Asset Contribution</label>
+              <select id="locContrib">
+                <option value="Industrial Land + Utilities (FEZ)">Industrial Land + Utilities (FEZ)</option>
+                <option value="Existing Factory Building + Workforce">Existing Factory Building + Workforce</option>
+                <option value="Raw Material Offtake + Distribution">Raw Material Offtake + Distribution</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-primary" id="matchLocalBtn">Match Audited Foreign OEMs</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;">Top Matched Foreign JV Candidates</h3>
+          <div id="localMatchOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ZONE 2: INVESTMENT INTELLIGENCE ==================== -->
+    <section id="view-intel-regions" class="view-panel" aria-labelledby="regHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="regHeading" data-i18n="reg_title">Dedicated Regional Investment Pages (14 Official Territories)</h2>
+          <p data-i18n="reg_sub">Complete 10-pillar investment dossier for every region of Uzbekistan with mini geographic locator, PF-177 assets, FEZs, incentives, and matched companies.</p>
+        </div>
+        <div style="min-width:260px;">
+          <label class="field-label" for="regionSelect">Select Uzbekistan Territory (14/14)</label>
+          <select id="regionSelect" aria-label="Select Uzbekistan Territory"></select>
+        </div>
+      </div>
+      <div id="regionPassportContainer"></div>
+    </section>
+
+    <section id="view-intel-countries" class="view-panel" aria-labelledby="cntHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="cntHeading" data-i18n="cnt_title">67 Country Investment Passports &amp; Global Source Catalog</h2>
+          <p data-i18n="cnt_sub">Select any of the 67 source countries to inspect its dedicated bilateral investment passport, entity-type composition, leading sectors, and flagship companies.</p>
+        </div>
+        <span class="provenance-stamp">Audited Dataset: 67 Jurisdictions • Verified: 2026-12-22</span>
+      </div>
+      <div class="filter-grid">
+        <input type="text" id="countrySearch" placeholder="Search country (Germany, Poland, Turkey, China, UAE...)" aria-label="Search country" />
+        <select id="countrySort" aria-label="Sort countries">
+          <option value="total">Sort by Total Companies</option>
+          <option value="confirmed">Sort by Confirmed UZ Links</option>
+          <option value="top100">Sort by Top-100 Priority</option>
+          <option value="avg_score">Sort by Avg Readiness Score</option>
+        </select>
+      </div>
+      <div class="split-country">
+        <div class="table-wrap" style="max-height:660px; overflow-y:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Country</th>
+                <th class="tabular">Total</th>
+                <th class="tabular">UZ Links</th>
+                <th class="tabular">Avg Fit</th>
+                <th>Passport</th>
+              </tr>
+            </thead>
+            <tbody id="countriesTableBody"></tbody>
+          </table>
+        </div>
+        <div class="card card-elevated" id="countryPassportPanel"></div>
+      </div>
+    </section>
+
+    <section id="view-intel-investors" class="view-panel" aria-labelledby="invHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="invHeading" data-i18n="inv_title">1,036 Audited Foreign Companies — CRM Intelligence Directory</h2>
+          <p data-i18n="inv_sub">Every entity is classified by organization type (OEM, Bank, DFI/Fund, Logistics, Developer, B2B Tech) and calibrated Readiness Score (max 90/100 — NOT consent). Private emails are locked inside Private CRM.</p>
+        </div>
+        <div class="tabular" id="invResultCount" style="font-weight:800; color:var(--emerald);"></div>
+      </div>
+      <div class="notice info" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+        <span><strong>Scoring Honesty Rule:</strong> Readiness Index (0–90/100) reflects analytical fit &amp; verification depth only. 93–100 is strictly reserved for legally signed investment agreements (<code>0</code> currently).</span>
+        <span>Verified: <strong>2026-12-22</strong></span>
+      </div>
+      <div class="filter-grid">
+        <input type="text" id="invSearch" placeholder="Search company, HQ city, sector, project..." aria-label="Search investors" />
+        <select id="invEntityFilter" aria-label="Filter by Entity Type"><option value="">All Entity Types (6)</option></select>
+        <select id="invSectorFilter" aria-label="Filter by Macro Sector"><option value="">All 14 Macro Sectors</option></select>
+        <select id="invCountryFilter" aria-label="Filter by Country"><option value="">All 67 Countries</option></select>
+        <select id="invRegionFilter" aria-label="Filter by Region"><option value="">All 14 Regions</option></select>
+        <select id="invStatusFilter" aria-label="Filter by Verification Status">
+          <option value="">All Verification Tiers</option>
+          <option value="CONFIRMED_UZ_PRESENCE_OR_DIALOGUE">Confirmed UZ Presence / Dialogue (257)</option>
+          <option value="REGIONAL_CIS_CA_ACTIVE_ESTIMATED_UZ_FIT">Regional CIS/CA Active (300)</option>
+          <option value="ESTIMATED_STRATEGIC_FIT_UNCONTACTED">Estimated Strategic Fit (479)</option>
+        </select>
+        <select id="invTierFilter" aria-label="Filter by Priority List">
+          <option value="">All Priorities</option>
+          <option value="top30">Top-30 Flagships</option>
+          <option value="top100">Top-100 Outreach</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Company &amp; Official Domain</th>
+              <th>Entity Type &amp; Sector</th>
+              <th>Target UZ Region</th>
+              <th>Verification &amp; Source</th>
+              <th class="tabular">Readiness (Max 90)</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="investorsTableBody"></tbody>
+        </table>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px; flex-wrap:wrap; gap:10px;">
+        <button type="button" class="btn btn-sm" id="invPrevBtn">Previous</button>
+        <span class="tabular" id="invPageInfo" style="font-size:13px; color:var(--ink-muted);"></span>
+        <button type="button" class="btn btn-sm" id="invNextBtn">Next</button>
+      </div>
+    </section>
+
+    <section id="view-intel-matching" class="view-panel" aria-labelledby="matchHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="matchHeading" data-i18n="match_title">AI Investor Matching Engine (Audited Taxonomy)</h2>
+          <p data-i18n="match_sub">Transparent multi-factor matching across 1,036 entities with strict entity-type separation and non-binding readiness scoring.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-bottom:18px;">
+        <div class="filter-grid">
+          <div>
+            <label class="field-label" for="matchRegion">Target Uzbekistan Region</label>
+            <select id="matchRegion"></select>
+          </div>
+          <div>
+            <label class="field-label" for="matchSector">Target Macro Sector</label>
+            <select id="matchSector"></select>
+          </div>
+          <div>
+            <label class="field-label" for="matchEntity">Organization Type</label>
+            <select id="matchEntity"><option value="">All Entity Types</option></select>
+          </div>
+          <div>
+            <label class="field-label" for="matchMinStatus">Verification Filter</label>
+            <select id="matchMinStatus">
+              <option value="all">All 1,036 Audited Entities</option>
+              <option value="confirmed_only">Confirmed UZ Presence Only (257)</option>
+              <option value="regional_plus">Confirmed + Regional CIS/CA (557)</option>
+            </select>
+          </div>
+        </div>
+        <button type="button" class="btn btn-emerald" id="runMatchingBtn">Compute Audited AI Match Ranking</button>
+      </div>
+      <div id="matchingResults" class="grid-2"></div>
+    </section>
+
+    <section id="view-intel-analytics" class="view-panel" aria-labelledby="anHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="anHeading" data-i18n="an_title">Executive Analytics, Entity Mix &amp; 12-Month Projections</h2>
+          <p data-i18n="an_sub">Post-audit sector &amp; organization distribution across 1,036 entities plus illustrative Conservative / Base / Optimistic commercial projections.</p>
+        </div>
+        <span class="provenance-stamp">Audit Baseline: 2026-12-22 • 0 False 100/100 Scores</span>
+      </div>
+      <div class="grid-3" style="margin-bottom:20px;">
+        <div class="card">
+          <h3 style="margin-top:0;">Organization Type Mix (1,036)</h3>
+          <div id="chartEntityTypes"></div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;">Top 10 Source Countries</h3>
+          <div id="chartCountries"></div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;">Audited 14 Macro Sectors</h3>
+          <div id="chartSectors"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section-header" style="margin-bottom:12px;">
+          <div>
+            <h3 style="margin:0;">12-Month Commercial Financial Scenarios (USD)</h3>
+            <p style="margin:4px 0 0; font-size:12.5px; color:var(--amber); font-weight:700;">NON-GUARANTEED PROJECTION NOTICE: Illustrative private advisory revenue model only. No guaranteed government budget or investor fees implied.</p>
+          </div>
+          <div class="seg-group" role="group" aria-label="Financial Scenario Selector">
+            <button type="button" class="seg-btn" data-scenario="conservative">Conservative</button>
+            <button type="button" class="seg-btn active" data-scenario="base">Base Case</button>
+            <button type="button" class="seg-btn" data-scenario="optimistic">Optimistic</button>
+          </div>
+        </div>
+        <div id="financeScenarioCard" class="grid-3 tabular"></div>
+      </div>
+    </section>
+
+    <!-- ==================== ZONE 3: PRIVATE CRM ==================== -->
+    <section id="view-crm-admin" class="view-panel" aria-labelledby="crmHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="crmHeading" data-i18n="crm_title">Private Admin CRM &amp; Outreach Governance</h2>
+          <p data-i18n="crm_sub">Protected behind server-side X-Admin-Token authentication. Executive emails and Top-100 outreach drafts are strictly isolated from Public Website &amp; Investment Intelligence.</p>
+        </div>
+        <span class="badge badge-danger" id="crmLockBadge">LOCKED • RBAC REQUIRED</span>
+      </div>
+
+      <div id="crmLoginPanel" class="card" style="max-width:580px;">
+        <h3 style="margin-top:0;">Authenticate to Unlock Protected Private CRM</h3>
+        <p style="font-size:13px; color:var(--ink-muted);">
+          Unauthenticated requests to <code>/api/admin/crm</code> return HTTP <code>401</code>; direct access to <code>/private_data/</code> is blocked with HTTP <code>403</code>.
+        </p>
+        <div style="margin:12px 0;">
+          <label class="field-label" for="crmTokenInput">Admin Sandbox Token (Demo Key: <code>INV1-ADMIN-DEMO-2026</code>)</label>
+          <input type="password" id="crmTokenInput" placeholder="Enter X-Admin-Token..." autocomplete="off" />
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary" id="crmLoginBtn">Unlock Private CRM</button>
+          <span id="crmLoginMsg" style="font-size:12.5px; font-weight:700;"></span>
+        </div>
+      </div>
+
+      <div id="crmUnlockedPanel" style="display:none;">
+        <div class="notice ok" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div><strong>RBAC Authenticated:</strong> Protected Top-100 executive contacts &amp; drafts loaded. Hard Guardrail: <strong>0 automated emails sent (DRAFT_ONLY)</strong>.</div>
+          <div style="display:flex; gap:8px;">
+            <select id="crmScopeSelect" aria-label="CRM Scope" style="width:auto;">
+              <option value="top30">Top-30 Flagship Deals</option>
+              <option value="top100" selected>Top-100 Outreach Drafts</option>
+            </select>
+            <button type="button" class="btn btn-sm" id="crmLogoutBtn">Lock CRM</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID &amp; Entity Type</th>
+                <th>Company &amp; Region</th>
+                <th>Verified Decision Makers</th>
+                <th>Official Contact Channel</th>
+                <th>Readiness &amp; Stage</th>
+                <th>Guardrail</th>
+              </tr>
+            </thead>
+            <tbody id="crmTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-crm-negotiations" class="view-panel" aria-labelledby="negHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="negHeading" data-i18n="neg_title">Private Deal Pipeline &amp; Negotiations Board (Top-30)</h2>
+          <p data-i18n="neg_sub">5-stage negotiation tracker for the Top-30 flagship MIIT proposals. Click "Next" to simulate workflow stage updates (local demo state only).</p>
+        </div>
+        <button type="button" class="btn btn-sm" id="resetKanbanBtn">Reset Demo Board</button>
+      </div>
+      <div id="kanbanBoard" class="kanban-grid"></div>
+    </section>
+
+    <section id="view-crm-documents" class="view-panel" aria-labelledby="docHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="docHeading" data-i18n="doc_title">Confidential Data Room &amp; Executive Document Center</h2>
+          <p data-i18n="doc_sub">MIIT 25-slide PPTX/PDF, Company Concept, Draft MoU, Bekzod Yo'ldoshev briefing script, 1,036 data audit changelog, and Top-100 outreach archive.</p>
+        </div>
+      </div>
+      <div id="documentsGrid" class="grid-2"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <div>
+        <strong>INVESTMENT ONE</strong> — Private Sovereign Investment Intelligence Sandbox (v2.0 Premium). Not an official portal of the Government of Uzbekistan.
+        <div style="margin-top:4px; font-size:11px;">
+          UI Tokens adapted from licensed original MUMIN FIGMA FACTORY PRO library • Uzbekistan ADM1 Map © geoBoundaries (CC-BY 4.0) • Audited: 2026-12-22
+        </div>
+      </div>
+      <div class="tabular" style="text-align:right;">
+        <strong>1,036 Audited Entities • 67 Countries • 14 Regions</strong>
+        <div style="font-size:11px;">Max Readiness Score: 90/100 (Not Consent) • 0 Public Emails • 0 Automated Emails Sent</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Rich Company Profile Dossier Modal -->
+  <div class="modal-backdrop" id="investorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px;">
+        <div style="display:flex; gap:13px; align-items:flex-start;">
+          <div class="company-logo" id="modalLogoBox" style="width:48px; height:48px; font-size:16px;"></div>
+          <div>
+            <div id="modalTopBadges" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:5px;"></div>
+            <h3 id="modalTitle" style="margin:0 0 3px; font-family:var(--font-display); font-size:21px;"></h3>
+            <div id="modalSubtitle" style="font-size:12.5px; color:var(--ink-muted);"></div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm" id="closeModalBtn" aria-label="Close dossier">Close</button>
+      </div>
+      <div id="modalBody" style="margin-top:16px; font-size:13.5px;"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
